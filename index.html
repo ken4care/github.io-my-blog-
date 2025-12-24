@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Blog</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <style>
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{position:static;left:0;width:auto;height:auto;padding:0.5rem;background:#fff;color:#000}
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="container-fluid" role="banner">
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><strong>My Personal Blog</strong></li>
+      </ul>
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container" role="main">
+    <h1>Posts</h1>
+    <section aria-labelledby="posts-list">
+      <h2 id="posts-list" class="visually-hidden">Blog posts</h2>
+
+      <article class="post" role="article" aria-labelledby="post-1-title">
+        <h3 id="post-1-title"><a href="posts/first-post.html">First Post</a></h3>
+        <p><small><time datetime="2025-12-01">Dec 1, 2025</time></small></p>
+        <p>A short introduction to the blog and what to expect.</p>
+      </article>
+
+      <article class="post" role="article" aria-labelledby="post-2-title">
+        <h3 id="post-2-title"><a href="posts/second-post.html">Second Post</a></h3>
+        <p><small><time datetime="2025-12-10">Dec 10, 2025</time></small></p>
+        <p>Another short post describing recent thoughts and experiments.</p>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="container" role="contentinfo">
+    <p>© 2025 My Personal Blog</p>
+  </footer>
+
+</body>
+</html>

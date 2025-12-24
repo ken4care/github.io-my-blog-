@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First Post — My Blog</title>
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <style>
+    .skip-link{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip-link:focus{position:static;left:0;width:auto;height:auto;padding:0.5rem;background:#fff;color:#000}
+  </style>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="container-fluid" role="banner">
+    <nav aria-label="Primary navigation">
+      <ul>
+        <li><strong>My Personal Blog</strong></li>
+      </ul>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content" class="container" role="main">
+    <article class="post" role="article" aria-labelledby="post-title">
+      <h1 id="post-title">First Post</h1>
+      <p><small><time datetime="2025-12-01">Dec 1, 2025</time></small></p>
+
+      <p>Welcome to the first official post. This is an accessible template for posts.</p>
+
+      <figure>
+        <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1200&q=80" alt="Close-up of a notebook and pen" loading="lazy">
+        <figcaption>Writing tools used for drafting posts.</figcaption>
+      </figure>
+
+      <p>More content goes here. Share your thoughts and experiences.</p>
+    </article>
+  </main>
+
+  <footer class="container" role="contentinfo">
+    <p>© 2025 My Personal Blog</p>
+  </footer>
+
+</body>
+</html>
